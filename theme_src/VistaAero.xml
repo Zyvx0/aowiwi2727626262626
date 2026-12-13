@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme name="VistaAero" version="1.1.0" vendor="FrutigerAeroBB" device="9790" os="7.1" display="480x360">
+
+  <colors>
+    <color id="primaryText" value="#FFFFFF" />
+    <color id="secondaryText" value="#D4F6FF" />
+    <color id="textShadow" value="#00101C" />
+    <color id="accentCyan" value="#7CE8FF" />
+    <color id="accentEmerald" value="#52E56B" />
+    <color id="selectionTop" value="#48C4FF" />
+    <color id="selectionBottom" value="#0078D7" />
+    <color id="dialogBorder" value="#A8F0FF" />
+  </colors>
+
+  <fonts>
+    <font id="bannerFont" family="BBAlpha Sans" size="14" style="bold" color="#FFFFFF" shadow="true" shadowColor="#00101C" />
+    <font id="trayClockFont" family="BBAlpha Sans" size="13" style="bold" color="#FFFFFF" shadow="true" shadowColor="#00101C" />
+    <font id="iconLabelFont" family="BBAlpha Sans" size="11" style="bold" color="#FFFFFF" shadow="true" shadowColor="#00101C" />
+    <font id="menuFont" family="BBAlpha Sans" size="15" style="plain" color="#FFFFFF" shadow="true" shadowColor="#00101C" />
+    <font id="dialogTitleFont" family="BBAlpha Sans" size="16" style="bold" color="#88ECFF" shadow="true" shadowColor="#00101C" />
+  </fonts>
+
+  <homescreen layout="bottomDock" transition="fade">
+    <wallpaper src="wallpaper_480x360.png" fit="fill" />
+
+    <!-- Top Aero Glass Status Banner (480x32) -->
+    <banner position="top" x="0" y="0" width="480" height="32"
+            background="top_banner_480x32.png" font="bannerFont" />
+
+    <!-- Windows Vista Sidebar Analog Clock Gadget (Kanan Atas) -->
+    <clock type="analog" x="388" y="40" width="82" height="82"
+           face="clock_face_82x82.png"
+           hourHand="clock_hour_82x82.png"
+           minuteHand="clock_minute_82x82.png" />
+
+    <!-- Windows 7 Superbar Bottom Dock + System Tray (480x74) -->
+    <dock position="bottom" x="0" y="286" width="480" height="74"
+          background="bottom_dock_480x74.png"
+          iconWidth="44" iconHeight="44"
+          cellWidth="64" cellHeight="68" maxIcons="6"
+          focusBackground="focus_highlight_64x68.png"
+          labelFont="iconLabelFont" />
+
+    <!-- System Tray Digital Clock di Sisi Kanan Superbar -->
+    <clock type="digital" x="404" y="334" width="64" height="20" font="trayClockFont" />
+
+    <!-- All Apps Grid -->
+    <iconGrid cellWidth="68" cellHeight="68" iconWidth="44" iconHeight="44"
+              focusBackground="focus_highlight_64x68.png" labelFont="iconLabelFont" />
+  </homescreen>
+
+  <dialogs>
+    <dialog background="dialog_bg_400x240.png" borderColor="#A8F0FF"
+            titleFont="dialogTitleFont" bodyFont="menuFont" />
+    <menu background="dialog_bg_400x240.png" borderColor="#A8F0FF"
+          itemFont="menuFont" highlightBackground="list_highlight_460x32.png"
+          highlightTextColor="#FFFFFF" />
+    <listHighlight background="list_highlight_460x32.png" textColor="#FFFFFF" />
+  </dialogs>
+
+  <icons>
+    <!-- Windows Vista / 7 Start Orb (Menu / All Apps) -->
+    <icon target="net_rim_bb_ribbon_app" src="orb_menu_44x44.png" />
+    <!-- BlackBerry Messenger (BBM) -->
+    <icon target="net_rim_bb_qm_peer" src="icon_bbm_44x44.png" />
+    <!-- Messages -->
+    <icon target="net_rim_bb_messaging_app" src="icon_messages_44x44.png" />
+    <!-- Browser (IE9 / Win7 Style) -->
+    <icon target="net_rim_bb_browser_field2" src="icon_browser_44x44.png" />
+    <!-- Music (Windows Media Player Style) -->
+    <icon target="net_rim_bb_mediaplayer_app" src="icon_music_44x44.png" />
+    <!-- Options / Control Panel -->
+    <icon target="net_rim_bb_options_app" src="icon_options_44x44.png" />
+  </icons>
+
+</theme>
